@@ -21,14 +21,21 @@ Deebul
         * Then discussion on setting goal for next sprint
 * Experience from old SDP
 * How to approach SDP?
-* Project
+* Goal
     * Factor Graph -> Build a library using GNU GSL 
     * SLAM -> Use GTSAM (which has factor graph) and build a SLAM with markers
+    * If possible do the SLAM with the factor graph build
 * Why Factor graph
     * A basic algorithm(tool) for solving many problems
     * https://twitter.com/AjdDavison/status/1511383584535461895
     * 
 * Why SLAM
+    *
+
+* What you will learn
+    * A very basic and important algorithm of Factor graph
+    * Software building experience
+    * Using to solve a problem in our case robot 
 
 
 
