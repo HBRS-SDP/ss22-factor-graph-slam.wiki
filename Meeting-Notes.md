@@ -24,6 +24,7 @@ Deebul
 * Goal
     * Factor Graph -> Build a library using GNU GSL 
     * SLAM -> Use GTSAM (which has factor graph) and build a SLAM with markers
+    * Deploy on robot using the camera.
     * If possible do the SLAM with the factor graph build
 * Why Factor graph
     * A basic algorithm(tool) for solving many problems
