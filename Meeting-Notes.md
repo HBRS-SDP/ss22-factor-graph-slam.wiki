@@ -1,0 +1,35 @@
+# Meeting Notes
+
+# First Meeting April 6th
+
+Deebul
+* What is the process
+* SCRUM 
+    * 2 Meetings every week 
+    * 1st meeting among developers to discuss what will be done/doing the week [10 in]
+        * Meeting will be documented in this wiki
+    * 2nd meeting with Deebul [30 min]
+    * 3 week sprint meeting [1hr]
+        * April 25
+        * May 16th
+        * June 6th holiday -> June 7th
+        * June 27th official ends
+        * But obvious I will like to continue
+    * Sprint meeting
+        * There should be some deliverable before each sprint meeting
+        * Then discussion on what went wrong or good 
+        * Then discussion on setting goal for next sprint
+* Experience from old SDP
+* How to approach SDP?
+* Project
+    * Factor Graph -> Build a library using GNU GSL 
+    * SLAM -> Use GTSAM (which has factor graph) and build a SLAM with markers
+* Why Factor graph
+    * A basic algorithm(tool) for solving many problems
+    * https://twitter.com/AjdDavison/status/1511383584535461895
+    * 
+* Why SLAM
+
+
+
+         
