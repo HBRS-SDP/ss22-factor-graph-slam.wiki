@@ -1,4 +1,6 @@
 # Meeting Notes
+# Second Meeting on April 11th
+* Discussion on Probability theory, Bayes theorem
 
 # First Meeting April 6th
 
@@ -9,7 +11,7 @@ Deebul
     * 1st meeting among developers to discuss what will be done/doing the week [10 in]
         * Meeting will be documented in this wiki
     * 2nd meeting with Deebul [30 min]
-    * 3 week sprint meeting [1hr]
+    * 3-week sprint meeting [1hr]
         * April 25
         * May 16th
         * June 6th holiday -> June 7th
@@ -18,13 +20,13 @@ Deebul
     * Sprint meeting
         * There should be some deliverable before each sprint meeting
         * Then discussion on what went wrong or good 
-        * Then discussion on setting goal for next sprint
+        * Then discussion on setting a goal for the next sprint
 * Experience from old SDP
 * How to approach SDP?
 * Goal
     * Factor Graph -> Build a library using GNU GSL 
-    * SLAM -> Use GTSAM (which has factor graph) and build a SLAM with markers
-    * Deploy on robot using the camera.
+    * SLAM -> Use GTSAM (which has a factor graph) and build a SLAM with markers
+    * Deploy on the robot using the camera.
     * If possible do the SLAM with the factor graph build
 * Why Factor graph
     * A basic algorithm(tool) for solving many problems
