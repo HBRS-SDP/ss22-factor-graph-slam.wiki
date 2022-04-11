@@ -1,6 +1,8 @@
 # Meeting Notes
 # Second Meeting on April 11th
 * Discussion on Probability theory, Bayes theorem
+* DIscussion on Distributions 
+* Goal setting for next sprint on April 25th
 
 # First Meeting April 6th
 
