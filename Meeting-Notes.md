@@ -29,7 +29,7 @@ Deebul
     * Factor Graph -> Build a library using GNU GSL 
     * SLAM -> Use GTSAM (which has a factor graph) and build a SLAM with markers
     * Deploy on the robot using the camera.
-    * If possible do the SLAM with the factor graph build
+    * If possible do the SLAM with the factor graph build using GNU GSL
 * Why Factor graph
     * A basic algorithm(tool) for solving many problems
     * https://twitter.com/AjdDavison/status/1511383584535461895
