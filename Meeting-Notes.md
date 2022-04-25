@@ -6,7 +6,12 @@
 * Discussion on GTSAM UML diagram
 * Importance of factor graphs 
   - Factor graphs are base tools and SLAM is a forward application
-
+* Discussion on factor graphs
+* Factor graphs (Analogy Aluminium profile)
+* What is marginal probability?
+* What is sum product algorithm?
+* Create a glossary to understand factor graph
+* Create a list of terms that are not understood
 
 # Second Meeting on April 11th
 * Discussion on Probability theory, Bayes theorem
