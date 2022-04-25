@@ -1,4 +1,11 @@
 # Meeting Notes
+
+# Third Meeting on April 25th
+* Goal setting for next sprint meeting 
+* Retrospection on the past sprint 
+* Discussion on GTSAM UML diagram 
+
+
 # Second Meeting on April 11th
 * Discussion on Probability theory, Bayes theorem
 * DIscussion on Distributions 
