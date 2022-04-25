@@ -3,7 +3,9 @@
 # Third Meeting on April 25th
 * Goal setting for next sprint meeting 
 * Retrospection on the past sprint 
-* Discussion on GTSAM UML diagram 
+* Discussion on GTSAM UML diagram
+* Importance of factor graphs 
+  - Factor graphs are base tools and SLAM is a forward application
 
 
 # Second Meeting on April 11th
