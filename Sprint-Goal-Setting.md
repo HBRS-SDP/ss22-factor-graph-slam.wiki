@@ -29,11 +29,14 @@
            - C++ - Basic examples, Kalman filter, 2D pose slam and Planar slam with landmarks
            - create a wiki with  all the details 
            - Explain with the wiki to all team members
-5. Well formulated UML diagram
-
-
+5. Well formulated UML diagram of classes related to marker-based SLAM
+           - Acceptance Criteria: 
+                        - Proper UML diagram
+                        - First draft for GNU GSL library
+6. Why it's difficult to use GTSAM? (Find problems in the GTSAM library)
+7. Give a name to the library
 6. Create the First draft of TODOs for doing landmark-based SLAM using GTSAM
-           - Execute aruco marker code
+           - Execute Aruco marker code
 
 
 
