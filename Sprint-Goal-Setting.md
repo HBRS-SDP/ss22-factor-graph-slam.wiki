@@ -19,8 +19,20 @@
 
 # May 16th Sprint Goal
 
+## Backlog for This Sprint 
 1. Make a presentation on Factor graphs 
 2. Make the SDP presentation (D2)
+3. GNU GSL library: The functions to be implemented, the algorithms to be implemented. 
+    - Acceptance criteria: with a documentation
+4. GTSAM =? Draw the UML Diagram.
+    - Acceptance criteria: 
+           - C++ - Basic examples, Kalman filter, 2D pose slam and Planar slam with landmarks
+           - create a wiki with  all the details 
+           - Explain with the wiki to all team members
+5. Create the First draft of TODOs for doing landmark-based SLAM using GTSAM
+           - Execute aruco marker code
+
+
 
 # April 25th Sprint Goal
 
