@@ -9,9 +9,13 @@
 * Discussion on factor graphs
 * Factor graphs (Analogy Aluminium profile)
 * What is marginal probability?
-* What is sum product algorithm?
-* Create a glossary to understand factor graph
+* What is the sum-product algorithm?
+* Create a glossary to understand the factor graph
 * Create a list of terms that are not understood
+* Goal is landmark-based slam, don't use toy problem
+* Understand the GTSAM and implement landmark-based slam
+* create a factor graph in GNU GSL from scratch
+
 
 # Second Meeting on April 11th
 * Discussion on Probability theory, Bayes theorem
