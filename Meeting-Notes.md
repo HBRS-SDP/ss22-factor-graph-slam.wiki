@@ -1,6 +1,20 @@
 # Meeting Notes
 
+# Fourth meeting on May 9th
+
+* C version of krashkov GitHub link 
+* Print and take video of aruco markers 
+* Use aruco marker detection tools
+* Use youbot for marker detection (record the bag file for camera and tf)
+* This is to create the dataset 
+
+* Need to show something on GTSAM 
+* Collect the video/bag files on (Camera, TF, cmd_vel)
+
+
+
 # Third Meeting on April 25th
+
 * Goal setting for next sprint meeting 
 * Retrospection on the past sprint 
 * Discussion on GTSAM UML diagram
