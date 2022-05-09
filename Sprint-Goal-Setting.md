@@ -16,7 +16,7 @@
 
 1. Make a presentation on Factor graphs
 2. SDP presentation - Midterm (D3)
-
+3. Collect Video of aruco marker and make graph as in Factor graph paper ![](https://gtsam.org/assets/fg-images/image1.png)
 # May 16th Sprint Goal
 
 ## Backlog for This Sprint 
