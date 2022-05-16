@@ -11,7 +11,7 @@
 # June 27th Sprint Goal
 
 # June 15th Sprint Goal
-
+## Backlog for this sprint
 1. Make a presentation on Factor graphs 
    - Identify all the algorithms needed 
    - Understand the algorithms needed for our implementation
