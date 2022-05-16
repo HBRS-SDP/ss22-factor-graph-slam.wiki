@@ -10,13 +10,25 @@
 
 # June 27th Sprint Goal
 
-1. Make a presentation on Factor graphs
+# June 15th Sprint Goal
 
-# June 7th Sprint Goal
+1. Make a presentation on Factor graphs 
+   - Identify all the algorithms needed 
+   - Understand the algorithms needed for our implementation
+2. SDP presentation - Midterm (D3) 
+3. Learn forney style factor graph (do the [B4 video](https://biaslab.github.io/teaching/bmlip/))
+4. GNU GSL library: The functions to be implemented, the algorithms to be implemented. 
+    - Acceptance criteria: with a documentation
+    - First draft for GNU GSL library
+    - Decision to be made: Do we need to continue with building the GNU-GSL library 
+5. Gazebo based data collection and aruco and the youbot based data collection
+Acceptance criteria:
+- Documentation:
+- docs => blog mapping from the dellawart paper with GTSAM library  (how to use the collected dataset with GTSAM)
+- video => explaining the process of data collection
+6. Convert the Krashkov repo to C (for discrete case)
+7. Collect a Video of the aruco marker and make a graph as in Factor graph paper![](https://gtsam.org/assets/fg-images/image1.png)
 
-1. Make a presentation on Factor graphs
-2. SDP presentation - Midterm (D3)
-3. Collect Video of aruco marker and make graph as in Factor graph paper ![](https://gtsam.org/assets/fg-images/image1.png)
 # May 16th Sprint Goal
 
 ## Backlog for This Sprint 
@@ -38,7 +50,7 @@
                         - First draft for GNU GSL library
 6. Why it's difficult to use GTSAM? (Find problems in the GTSAM library)
 7. Give a name to the library
-8. Create the First draft of TODOs for doing landmark-based SLAM using GTSAM
+8. Create the First draft of TODOs for doing landmark-based SLAM using GTSAM [DONE]
            - Execute the Aruco marker code
 9. Draw factor graph for SLAM(Frank dellawart paper) 
 
