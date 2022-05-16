@@ -16,3 +16,8 @@ Acceptance criteria:
 - video => explaining the process of data collection
 6. Convert the Krashkov repo to C (for discrete case)
 7. Collect a Video of the aruco marker and make a graph as in Factor graph paper![](https://gtsam.org/assets/fg-images/image1.png)
+
+
+## Goals done
+
+** Add the sprint goals which are done - here**
