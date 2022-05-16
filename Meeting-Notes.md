@@ -1,5 +1,23 @@
 # Meeting Notes
 
+# Fifth meeting on May 16th
+
+1. Fill the readme with appropriate content 
+2. For toy example what are the function needed for the toy example(from the paper) 
+
+Minimum viable:
+1. Gtsam 
+
+- IMU + aruco (data from hand held camera)
+- Pose + aruco (data from the robot)
+
+Question:
+
+1. Does the factor represent the joint probability or conditional probability?
+2. Does factor graphs directed graph like a bayesian network (does loops possible in factor graphs)?
+3. Is the sum product a sampling-based algorithm?
+
+
 # Fourth meeting on May 9th
 
 * C version of krashkov GitHub link 
