@@ -20,4 +20,5 @@
 - [8] [BIAS Lab course Factor graph](https://biaslab.github.io/teaching/bmlip/) Watch the factor graph course and lab videos
     - [Forney style Julia library basic paper](https://arxiv.org/pdf/1811.03407.pdf) Read the paper for the design decisions and the different algorithms in inference
     - []()
+- [9] [Mini Sam a simple factor graph implementation in cpp python](https://minisam.readthedocs.io/index.html)
 
