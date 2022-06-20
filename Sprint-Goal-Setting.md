@@ -8,7 +8,29 @@
 - May 9th
 - June 6th
 
-# June 27th Sprint Goal
+# July 15th Sprint Goal
+1. Generate a world in gazebo.
+Acceptance criteria:
+- World shoud contain aruco markers on the floor.
+- Robot should follow a path.
+- Robot should Locate the markers.
+- Save location of the markers relative to the robot's base on a .CSV file.
+
+2. Create an example forney style factor graph. Acceptance criteria:
+- Deliver a python file. 
+- Implement some product algorithm. 
+- Data structure for forney style factor graph.
+
+3. Plot raw odom data. Acceptance criteria:
+- Deliver a python file and graph of data.
+
+4. Implementation of basic examples of GTSAM using /odom data as input. Acceptance criteria:
+- Plot the robot trajectory.
+ 
+5. Implement C for the forney style factor graph example. Acceptance criteria:
+- Deliver a C file.
+
+
 
 # June 15th Sprint Goal
 ## Backlog for this sprint
