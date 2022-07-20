@@ -3,10 +3,20 @@
     * Factor Graph -> Build a library using GNU GSL
     * SLAM -> Use GTSAM (which has factor graph) and build a SLAM with markers
 
-## SDP Meeting dates
+# Final goals  
 
-- May 9th
-- June 6th
+1. Belief propagation in python 
+- try networkx for representation
+
+2. Gtsam implemented + ROS node + Real-time or simulation 
+
+3. Video presentation [1hr]
+
+- Factor graph
+- Forney style factor graph
+- Inferencing methods
+- Jupyter notebook for examples 
+- Exercises for learning factor graph 
 
 # July 15th Sprint Goal
 1. Generate a world in gazebo.
